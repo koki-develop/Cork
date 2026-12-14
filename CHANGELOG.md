@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.22.2](https://github.com/koki-develop/Cork/compare/v0.22.1...v0.22.2) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** update vite, vitest, cookie, rustls and serde_with to patched versions ([#69](https://github.com/koki-develop/Cork/issues/69)) ([a1ff40e](https://github.com/koki-develop/Cork/commit/a1ff40e16bad431bcbbfbd5e51945026970371c5))
+
 ## [0.22.1](https://github.com/koki-develop/Cork/compare/v0.22.0...v0.22.1) (2026-08-30)
 
 
